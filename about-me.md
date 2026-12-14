@@ -28,7 +28,7 @@ Rick，程序员，业余[^1]开源布道者。关注开源、云原生等领域
 | ALC Beijing Podcast | [Talk_Is_Not_Cheap！](https://www.ximalaya.com/sound/583205323) | 2022年11月3日 |
 
 ## 相关专利
-* 基于接口契约的设备实现档位组合与等价性验证方法，公开号：[CN123270110A]https://patents.google.com/patent/CN123270110A)，申请号：202611527679.9
+* 基于接口契约的设备实现档位组合与等价性验证方法，公开号：[CN123270110A](https://patents.google.com/patent/CN123270110A)，申请号：202611527679.9
 * 一种巡检图像材料引用式异步检测告警方法及系统，公开号：[CN123161041A](https://patents.google.com/patent/CN123161041A)，申请号：2026108006672
 * 一种用于数据包转发的模型，公开号：[CN103634206A](https://patents.google.com/patent/CN103634206A)，申请号：CN201210299405.0
 
